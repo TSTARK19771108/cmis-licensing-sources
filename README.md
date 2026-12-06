@@ -15,3 +15,7 @@ Encoder WASM SHA-256: `023cd419e4cf6d95ca3342f0d5b5e0ee3678bef3c393bc1bf7a8fa94f
 The encoder extension is MPL 2.0; the included FFmpeg AAC build is LGPL 2.1-or-later. Original notices remain with each source. No blanket license is applied to all source trees.
 
 Source availability does not by itself establish compliance with every website or Apple/Google distribution requirement. Store/EULA/source-access-route review and independent modified-library relink validation remain outstanding. This release does not retroactively establish provenance or compliance for encoder 1.61.3.
+
+## Amendments
+
+- [Amendment 01 — clean build environment (2026-12-06)](amendments/aac-encoder-1.66.5-amendment-01-clean-build-environment.md): build and relink with host include/library paths unset. Documentation only; the files at tag `aac-encoder-1.66.5` are unchanged.
